@@ -190,7 +190,7 @@ importers:
         version: 4.0.128(zod@4.6.7)
       '@hono/zod-validator':
         specifier: ^0.9.0
-        version: 0.9.1(hono@4.13.22)(zod@4.6.7)
+        version: 0.9.1(hono@4.13.23)(zod@4.6.7)
       ai:
         specifier: ^7.0.0
         version: 7.0.183(zod@4.6.7)
@@ -202,7 +202,7 @@ importers:
         version: 3.15.1
       hono:
         specifier: ^4.11.9
-        version: 4.13.22
+        version: 4.13.23
       three:
         specifier: ^0.187.0
         version: 0.187.0
@@ -1478,8 +1478,8 @@ packages:
   gsap@3.15.1:
     resolution: {integrity: sha512-63yjWRFWj3QRP1UOuD8kcidCcy3nxb1mMRpwHr/xJRvPfm9GtWOXFAYUiL0ro1fgPq2nY53LR+98pAgy9BumBg==}
 
-  hono@4.13.22:
-    resolution: {integrity: sha512-wncKd5/40Pj8grx0RZ2fgNIicFEmVFwIHT5UFLTnphR8I6AQWFf9c2JoM6ZJ9g8y4pMzg3sNlCVNe0m2Yclg0Q==}
+  hono@4.13.23:
+    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
     engines: {node: '>=16.9.0'}
 
   json-schema@0.4.0:
@@ -2055,9 +2055,9 @@ snapshots:
   '@esbuild/win32-x64@0.28.1':
     optional: true
 
-  '@hono/zod-validator@0.9.1(hono@4.13.22)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.1(hono@4.13.23)(zod@4.6.7)':
     dependencies:
-      hono: 4.13.22
+      hono: 4.13.23
       zod: 4.6.7
 
   '@img/colour@1.1.0': {}
@@ -2652,7 +2652,7 @@ snapshots:
 
   gsap@3.15.1: {}
 
-  hono@4.13.22: {}
+  hono@4.13.23: {}
 
   json-schema@0.4.0: {}
 
